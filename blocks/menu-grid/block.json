@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "crispy-chicken/menu-grid",
+  "version": "1.0.0",
+  "title": "Grid do Cardápio (Bento)",
+  "category": "crispy-chicken",
+  "icon": "grid-view",
+  "description": "Grade dinâmica de pratos com layout Bento agrupado por categorias ou filtro individual.",
+  "keywords": ["cardapio", "menu", "pratos", "comida", "produtos", "bento"],
+  "supports": {
+    "align": ["full", "wide"],
+    "html": false
+  },
+  "attributes": {
+    "sectionTitle": {
+      "type": "string",
+      "default": "Our Menu"
+    },
+    "category": {
+      "type": "string",
+      "default": "all"
+    },
+    "showTabs": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "render": "file:./render.php"
+}

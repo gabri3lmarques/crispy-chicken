@@ -1,0 +1,38 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "crispy-chicken/brand-story",
+  "version": "1.0.0",
+  "title": "História da Marca (Split)",
+  "category": "crispy-chicken",
+  "icon": "book-alt",
+  "description": "Seção dividida de 2 colunas com história da marca e imagem temática em destaque.",
+  "keywords": ["historia", "sobre", "story", "split", "marca"],
+  "supports": {
+    "align": ["full", "wide"],
+    "html": false
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "The Perfect Crunch"
+    },
+    "paragraph1": {
+      "type": "string",
+      "default": "It all started with a simple belief: fried chicken should be an experience, not just a meal. Decades ago, in a modest family kitchen, our founder experimented tirelessly to perfect a batter that would shatter on the first bite while keeping the meat impossibly juicy inside."
+    },
+    "paragraph2": {
+      "type": "string",
+      "default": "Today, we hold true to that original vision. Every piece of Crispy Chicken is hand-breaded, carefully fried to a golden perfection, and served hot. We aren't just serving fast food; we're serving a legacy of flavor, warmth, and high-energy hospitality."
+    },
+    "image": {
+      "type": "string",
+      "default": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&auto=format&fit=crop&q=80"
+    },
+    "reverseLayout": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "render": "file:./render.php"
+}

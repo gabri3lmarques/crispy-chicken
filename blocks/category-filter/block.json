@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "crispy-chicken/category-filter",
+  "version": "1.0.0",
+  "title": "Filtro de Categorias",
+  "category": "crispy-chicken",
+  "icon": "filter",
+  "description": "Barra de abas com scroll horizontal para filtrar pratos por categoria.",
+  "keywords": ["filtro", "categorias", "tabs", "cardapio"],
+  "supports": {
+    "align": ["full", "wide"],
+    "html": false
+  },
+  "attributes": {
+    "activeCategory": {
+      "type": "string",
+      "default": "all"
+    }
+  },
+  "render": "file:./render.php"
+}

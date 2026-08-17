@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "crispy-chicken/hero-banner",
+  "version": "1.0.0",
+  "title": "Hero Banner",
+  "category": "crispy-chicken",
+  "icon": "cover-image",
+  "description": "Banner de destaque com imagem de fundo, título impactante, texto e botão de ação.",
+  "keywords": ["hero", "banner", "destaque", "frango", "crispy"],
+  "supports": {
+    "align": ["full", "wide"],
+    "html": false
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "The Crispiest Chicken in Town"
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "Irresistible flavor, perfect texture. Experience true fried chicken, prepared with our secret spice recipe."
+    },
+    "buttonText": {
+      "type": "string",
+      "default": "Order Now"
+    },
+    "buttonUrl": {
+      "type": "string",
+      "default": "#menu"
+    },
+    "buttonIcon": {
+      "type": "string",
+      "default": "arrow_forward"
+    },
+    "backgroundImage": {
+      "type": "string",
+      "default": "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=1600&auto=format&fit=crop&q=80"
+    }
+  },
+  "render": "file:./render.php"
+}

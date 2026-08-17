@@ -1,0 +1,34 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "crispy-chicken/cta-banner",
+  "version": "1.0.0",
+  "title": "Banner de Chamada (CTA)",
+  "category": "crispy-chicken",
+  "icon": "megaphone",
+  "description": "Seção de chamada para ação centralizada com botão para o cardápio ou pedido.",
+  "keywords": ["cta", "banner", "chamada", "botao", "acao"],
+  "supports": {
+    "align": ["full", "wide"],
+    "html": false
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Join the Family"
+    },
+    "description": {
+      "type": "string",
+      "default": "Ready to taste the legacy? Explore our menu and find your new favorite meal today."
+    },
+    "buttonText": {
+      "type": "string",
+      "default": "See the Menu"
+    },
+    "buttonUrl": {
+      "type": "string",
+      "default": "/cardapio/"
+    }
+  },
+  "render": "file:./render.php"
+}

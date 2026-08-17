@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "crispy-chicken/values-grid",
+  "version": "1.0.0",
+  "title": "Diferenciais e Valores",
+  "category": "crispy-chicken",
+  "icon": "awards",
+  "description": "Grid de 3 colunas com ícones destacados, títulos e descrições dos diferenciais da marca.",
+  "keywords": ["valores", "diferenciais", "qualidades", "sobre", "features"],
+  "supports": {
+    "align": ["full", "wide"],
+    "html": false
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "What Makes Us Different"
+    }
+  },
+  "render": "file:./render.php"
+}

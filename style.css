@@ -1,0 +1,45 @@
+/*
+Theme Name: Crispy Chicken
+Theme URI: https://github.com/crispy-chicken
+Author: Crispy Chicken Team
+Author URI: https://crispychicken.local
+Description: Tema WordPress customizado e moderno para restaurantes e delivery de frango frito com blocos Gutenberg nativos e suporte a pedidos.
+Version: 1.0.0
+Tested up to: 6.7
+Requires at least: 6.0
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: crispy-chicken
+*/
+
+/* Custom Base Utilities */
+.ambient-shadow {
+    box-shadow: 0 4px 12px rgba(175, 16, 26, 0.05), 0 1px 2px rgba(228, 190, 186, 0.2);
+}
+
+.tactile-shadow-1 {
+    box-shadow: 0 4px 12px rgba(175, 16, 26, 0.08), 0 1px 2px rgba(175, 16, 26, 0.04);
+}
+
+.divider-crunchy {
+    border-top: 2px dashed var(--tw-colors-outline-variant, #e4beba);
+}
+
+/* Smooth Scrolling Base */
+html {
+    scroll-behavior: smooth;
+}
+
+[id] {
+    scroll-margin-top: 90px;
+}
+
+/* Scrollbar Hide */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
